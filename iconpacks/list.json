@@ -167,7 +167,7 @@
       "config": "https://raw.githubusercontent.com/dora727/doraa-pyoncordstuff/master/Packs/MaterialTwoTone/config.json",
       "load": "https://raw.githubusercontent.com/dora727/doraa-pyoncordstuff/master/Packs/MaterialTwoTone/"
     },
-    {
+        {
       "id": "iconsaxbulk",
       "name": "Iconsax Bulk",
       "description": "Twotoned Iconsax!",
@@ -187,6 +187,22 @@
       "suffix": "",
       "config": "https://raw.githubusercontent.com/dora727/doraa-pyoncordstuff/master/Packs/IconsaxBulk/config.json",
       "load": "https://raw.githubusercontent.com/dora727/doraa-pyoncordstuff/master/Packs/IconsaxBulk/"
+    },
+    {
+      "id": "silksong-test",
+      "name": "Silksong Test",
+      "description": "Five-icon Silksong iconpack for Raincord Themes++.",
+      "credits": {
+        "authors": [
+          {
+            "name": "Rayhan"
+          }
+        ],
+        "sources": []
+      },
+      "suffix": "",
+      "config": "https://raw.githubusercontent.com/rayhan0706/pack-test/main/config.json",
+      "load": "https://raw.githubusercontent.com/rayhan0706/pack-test/main/"
     }
   ],
   "_notes": [
